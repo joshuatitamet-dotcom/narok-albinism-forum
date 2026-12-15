@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand palette taken from the NAA logo (blue) */
+  --color-brand-50: #eef2fb;
+  --color-brand-100: #dbe4f7;
+  --color-brand-700: #2d4bb0;
+  --color-brand-800: #243c9c;
+  --color-brand-900: #1a2b73;
+  --color-accent: #b42424;
+}
+
+html { scroll-behavior: smooth; }
